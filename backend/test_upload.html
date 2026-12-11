@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>TenderConnect Document Upload</title>
+</head>
+<body>
+    <h2>Upload Supporting Document</h2>
+
+    <form action="api/upload_document.php"
+          method="POST"
+          enctype="multipart/form-data">
+
+        <input type="hidden" name="bid_id" value="15">
+        <input type="hidden" name="supplier_id" value="2">
+
+        <label>Select your PDF document:</label>
+        <input type="file" name="document"
+               accept=".pdf,application/pdf" required>
+
+        <button type="submit">Upload PDF</button>
+    </form>
+</body>
+</html>
